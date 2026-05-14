@@ -16,7 +16,7 @@ const SignupPage = () => {
         if (res.data.token) {
             localStorage.setItem('auth_token', res.data.token);
         }
-        router.push('/create');
+        window.location.href = '/create';
     }
   return (
     <div className="min-h-[calc(100vh-160px)] flex items-center justify-center p-6">

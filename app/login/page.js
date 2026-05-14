@@ -14,7 +14,7 @@ const LoginPage = () => {
         const res = await axios.post('/api/auth/login', { email, password });
         if (res.data.token) {
             localStorage.setItem('auth_token', res.data.token);
-            router.push('/create');
+            window.location.href = '/create';
         }
     }
   return (

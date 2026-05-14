@@ -16,6 +16,7 @@ const Navbar = () => {
         localStorage.removeItem('auth_token');
         setLoggedIn(false);
         setIsMenuOpen(false);
+        window.location.href = '/login';
     }
 
     useEffect(() => {
