@@ -10,7 +10,7 @@ export function middleware(request) {
         return NextResponse.redirect(new URL('/', request.url))
     }
 
-    if (path.startsWith('/api/todo') && !token) {
+    if ((path.startsWith('/api/todo') || path.startsWith('/create')) && !token) {
         return NextResponse.redirect(new URL('/login', request.url))
     }
 
@@ -20,6 +20,7 @@ export function middleware(request) {
 export const config = {
     matcher: [
         '/api/todo/:path*',
+        '/create/:path*',
         '/login',
         '/signup',
         '/register'
