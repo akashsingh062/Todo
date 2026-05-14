@@ -39,7 +39,7 @@ const Navbar = () => {
                     </Link>
                 </li>
                 <li>
-                    <Link href='/create' className="group relative text-base font-medium text-foreground py-2 transition-colors duration-300 opacity-80 hover:text-blue-400 hover:opacity-100">
+                    <Link href={loggedIn ? '/create' : '/login'} className="group relative text-base font-medium text-foreground py-2 transition-colors duration-300 opacity-80 hover:text-blue-400 hover:opacity-100">
                         Todo
                         <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-gradient-to-r from-cyan-400 to-blue-500 transition-all duration-300 group-hover:w-full rounded-full"></span>
                     </Link>
